@@ -15,7 +15,7 @@ The app talks to a **test server**. Every person, number and file in this test i
 
 ## Signing in
 
-- `athena.account` is **"new"**: tap **Create account**. Type `athena.name` as the full name.
+- `athena.account` is **"new"**: register (the welcome screen's button says **Register with mobile number**; scroll if you do not see it). Type `athena.name` as the full name.
 - `athena.account` is **"seeded"**: the account already exists with her pregnancy and documents. Tap **Sign in**. If `athena.relation` is set, you are a relative signing in on her behalf.
 - The mobile number field already shows `+91`. Type only the ten digits after it: for `+919000000001`, type `9000000001`.
 - **The code is always `123456`.** Type it yourself. You may type a wrong code once first (for example `111111`) to see the error, then the right one.
