@@ -214,5 +214,205 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "priya",
+    "platform": "android",
+    "profile": "24, first baby, about 8 weeks pregnant, careful reader, uses a slightly larger text size on a small phone.",
+    "goal": "Create her account, finish the Little One onboarding as expecting, and find out what is happening with her baby this week.",
+    "locale": "en-IN",
+    "geo": [26.8467, 80.9462],
+    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"},
+    "athena": {"name": "Priya Sharma", "phone": "+919000000001", "doctor": {"name": "Dr Neha Kapoor", "phone": "+919000000101"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Chiku", "dates": {"from": "due", "weeks": 8}, "birthday": "2002-03-14"}}
+  },
+  {
+    "id": "sneha",
+    "platform": "android",
+    "profile": "29, second baby, about 24 weeks pregnant, taps fast and skips every text, dark mode everywhere.",
+    "goal": "Reach Home and her baby's week as fast as possible, skipping every optional step on the way.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1, "theme": "dark"},
+    "athena": {"name": "Sneha Patil", "phone": "+919000000002", "doctor": {"name": "Dr Rohan Desai", "phone": "+919000000102"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": null, "dates": "not_sure", "birthday": null}}
+  },
+  {
+    "id": "kavita",
+    "platform": "android",
+    "profile": "33, planning to conceive in the next few months, reads everything before she decides.",
+    "goal": "Take the 'planning a pregnancy' path and judge whether the app already has something useful for her.",
+    "locale": "en-IN",
+    "geo": [18.5204, 73.8567],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"},
+    "athena": {"name": "Kavita Joshi", "phone": "+919000000003", "doctor": {"name": "Dr Sunita Pai", "phone": "+919000000103"}, "account": "new", "onboarding": {"intent": "planning", "baby_nickname": null, "dates": null, "birthday": "1993-07-21"}}
+  },
+  {
+    "id": "meera",
+    "platform": "android",
+    "profile": "27, just exploring after a friend recommended the app, uses it on the bus with a weak connection.",
+    "goal": "Finish onboarding in short sessions, leaving the app and coming back, and see whether anything is lost.",
+    "locale": "en-IN",
+    "geo": [9.9312, 76.2673],
+    "device": {"name": "Pixel 4, Android 11, flaky network", "profile": "pixel_4", "android_api": 30, "font_scale": 1, "theme": "dark", "network": "flaky"},
+    "athena": {"name": "Meera Nair", "phone": "+919000000004", "doctor": {"name": "Dr Thomas Mathew", "phone": "+919000000104"}, "account": "new", "onboarding": {"intent": "exploring", "baby_nickname": null, "dates": null, "birthday": null}}
+  },
+  {
+    "id": "lakshmi",
+    "platform": "android",
+    "profile": "61, low vision, uses Android's largest font with increased contrast. Helps her daughter Kavya, who is 26 weeks pregnant.",
+    "goal": "Sign in with her daughter's number on the family phone and read Home and the baby's week without zooming.",
+    "locale": "en-IN",
+    "geo": [13.0827, 80.2707],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2, "theme": "light", "increase_contrast": true},
+    "athena": {"name": "Kavya Iyer", "relation": "Lakshmi signs in to her daughter Kavya's account.", "phone": "+919000000005", "doctor": {"name": "Dr Anand Krishnan", "phone": "+919000000105"}, "account": "seeded", "seed": {"date_of_birth": "1996-02-11", "weeks": 26, "dates_from": "due", "emergency_contact": "+919000000205", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 12}, {"file": "dating-scan.jpg", "name": "usg-dating-scan", "week": 8}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 14}]}}
+  },
+  {
+    "id": "ananya",
+    "platform": "android",
+    "profile": "22, about 14 weeks pregnant, new to smartphones, reads Hindi much more easily than English.",
+    "goal": "Understand what the app is for and finish onboarding, reporting every place where English alone stops her.",
+    "locale": "hi-IN",
+    "geo": [25.5941, 85.1376],
+    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"},
+    "athena": {"name": "Ananya Kumari", "phone": "+919000000006", "doctor": {"name": "Dr Rekha Sinha", "phone": "+919000000106"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Munna", "dates": {"from": "last_period", "weeks": 14}, "birthday": "2004-01-09"}}
+  },
+  {
+    "id": "fatima",
+    "platform": "android",
+    "profile": "31, about 32 weeks pregnant, keeps every report and wants them in order before each check-up.",
+    "goal": "Add a lab report from Downloads, find it in her library, fix its title or category, and open the original.",
+    "locale": "en-IN",
+    "geo": [17.385, 78.4867],
+    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1, "theme": "light"},
+    "athena": {"name": "Fatima Shaikh", "phone": "+919000000007", "doctor": {"name": "Dr Imran Qureshi", "phone": "+919000000107"}, "account": "seeded", "seed": {"date_of_birth": "1995-03-02", "weeks": 32, "dates_from": "last_period", "emergency_contact": "+919000000207", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 10}, {"file": "thyroid.pdf", "name": "lab-thyroid-profile", "week": 10}, {"file": "dating-scan.jpg", "name": "usg-dating-scan", "week": 8}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 14}, {"file": "antenatal-visit.pdf", "name": "visit-antenatal-check", "week": 28}, {"file": "locked-report.pdf", "name": "lab-thyroid-report-locked"}]}}
+  },
+  {
+    "id": "divya",
+    "platform": "android",
+    "profile": "34, about 36 weeks pregnant, appointment with a new doctor tomorrow, dark mode.",
+    "goal": "Share her Passport with the doctor for three hours, show the code, check who opened it, then stop sharing.",
+    "locale": "en-IN",
+    "geo": [12.9716, 77.5946],
+    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1, "theme": "dark"},
+    "athena": {"name": "Divya Menon", "phone": "+919000000008", "doctor": {"name": "Dr Lata Reddy", "phone": "+919000000108"}, "account": "seeded", "seed": {"date_of_birth": "1992-09-19", "weeks": 36, "dates_from": "due", "emergency_contact": "+919000000208", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 28}, {"file": "dating-scan.jpg", "name": "usg-growth-scan", "week": 32}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 20}, {"file": "antenatal-visit.pdf", "name": "visit-antenatal-check", "week": 34}]}}
+  },
+  {
+    "id": "rekha",
+    "platform": "android",
+    "profile": "28, about 18 weeks pregnant, red-green colour blind, wants to keep memories for her family.",
+    "goal": "Create her account, then keep a first moment in Story and invite her mother to the Family Circle.",
+    "locale": "en-IN",
+    "geo": [26.9124, 75.7873],
+    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"},
+    "athena": {"name": "Rekha Choudhary", "phone": "+919000000009", "doctor": {"name": "Dr Vikram Singh", "phone": "+919000000109"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Gudiya", "dates": {"from": "due", "weeks": 18}, "birthday": "1998-05-30"}}
+  },
+  {
+    "id": "nisha",
+    "platform": "android",
+    "profile": "30, about 20 weeks pregnant, uses the family tablet in the evenings.",
+    "goal": "Use Home, Story and the Passport on the big screen and judge whether the layout uses the space.",
+    "locale": "en-IN",
+    "geo": [28.6139, 77.209],
+    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1, "theme": "light"},
+    "athena": {"name": "Nisha Agarwal", "phone": "+919000000010", "doctor": {"name": "Dr Pooja Bansal", "phone": "+919000000110"}, "account": "seeded", "seed": {"date_of_birth": "1996-11-03", "weeks": 20, "dates_from": "last_period", "emergency_contact": "+919000000210", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 12}, {"file": "dating-scan.jpg", "name": "usg-anomaly-scan", "week": 19}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 14}]}}
+  },
+  {
+    "id": "aisha",
+    "platform": "ios",
+    "profile": "26, first baby, about 12 weeks pregnant, small iPhone with large text.",
+    "goal": "Create her account, finish onboarding, and open her emergency card.",
+    "locale": "en-IN",
+    "geo": [22.5726, 88.3639],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "large", "theme": "light"},
+    "athena": {"name": "Aisha Khan", "phone": "+919000000011", "doctor": {"name": "Dr Farah Ali", "phone": "+919000000111"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Noor", "dates": {"from": "due", "weeks": 12}, "birthday": "2000-10-02"}}
+  },
+  {
+    "id": "rohini",
+    "platform": "ios",
+    "profile": "35, about 28 weeks pregnant, big iPhone with the largest standard text, always between meetings.",
+    "goal": "Sign in on her new phone and check her due date and emergency contact in under two minutes.",
+    "locale": "en-IN",
+    "geo": [19.076, 72.8777],
+    "device": {"simulator": "iPhone 16 Pro Max", "ios": 26, "text_size": "extra-extra-extra-large", "theme": "light"},
+    "athena": {"name": "Rohini Kulkarni", "phone": "+919000000012", "doctor": {"name": "Dr Milind Gokhale", "phone": "+919000000112"}, "account": "seeded", "seed": {"date_of_birth": "1991-06-27", "weeks": 28, "dates_from": "due", "emergency_contact": "+919000000212", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 24}, {"file": "dating-scan.jpg", "name": "usg-anomaly-scan", "week": 20}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 16}]}}
+  },
+  {
+    "id": "pooja",
+    "platform": "ios",
+    "profile": "25, about 16 weeks pregnant, design student, dark mode, expects a polished app.",
+    "goal": "Explore everything and decide whether she would recommend the app to a friend.",
+    "locale": "en-IN",
+    "geo": [23.0225, 72.5714],
+    "device": {"simulator": "iPhone 16", "ios": 26, "text_size": "medium", "theme": "dark"},
+    "athena": {"name": "Pooja Shah", "phone": "+919000000013", "doctor": {"name": "Dr Hetal Mehta", "phone": "+919000000113"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Pihu", "dates": {"from": "last_period", "weeks": 16}, "birthday": "2001-12-25"}}
+  },
+  {
+    "id": "shalini",
+    "platform": "ios",
+    "profile": "32, about 30 weeks pregnant, uses the family iPad with a large accessibility text size, dark mode.",
+    "goal": "Look through her documents and share them with her doctor on the iPad.",
+    "locale": "en-IN",
+    "geo": [12.9716, 77.5946],
+    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 26, "text_size": "accessibility-extra-large", "theme": "dark"},
+    "athena": {"name": "Shalini Rao", "phone": "+919000000014", "doctor": {"name": "Dr Suresh Hegde", "phone": "+919000000114"}, "account": "seeded", "seed": {"date_of_birth": "1994-04-08", "weeks": 30, "dates_from": "last_period", "emergency_contact": "+919000000214", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 26}, {"file": "glucose.pdf", "name": "lab-glucose-tolerance-test", "week": 26}, {"file": "dating-scan.jpg", "name": "usg-growth-scan", "week": 28}, {"file": "antenatal-visit.pdf", "name": "visit-antenatal-check", "week": 29}, {"file": "locked-report.pdf", "name": "lab-thyroid-report-locked"}]}}
+  },
+  {
+    "id": "deepa",
+    "platform": "ios",
+    "profile": "58, low vision, the largest accessibility text on a small iPhone, increased contrast and reduced motion. Helps her daughter-in-law Ishita.",
+    "goal": "Sign in for her daughter-in-law and check that every button stays readable and reachable.",
+    "locale": "en-IN",
+    "geo": [22.5726, 88.3639],
+    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 26, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true},
+    "athena": {"name": "Ishita Bose", "relation": "Deepa signs in to her daughter-in-law Ishita's account.", "phone": "+919000000015", "doctor": {"name": "Dr Arindam Ghosh", "phone": "+919000000115"}, "account": "seeded", "seed": {"date_of_birth": "1997-08-15", "weeks": 24, "dates_from": "due", "emergency_contact": "+919000000215", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 12}, {"file": "dating-scan.jpg", "name": "usg-anomaly-scan", "week": 20}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 16}]}}
+  },
+  {
+    "id": "zoya",
+    "platform": "ios",
+    "profile": "29, just found out she is about 6 weeks pregnant, anxious, reads every word twice.",
+    "goal": "Go through onboarding, the weekly guide and Community, and report anything that feels alarming or unclear.",
+    "locale": "en-IN",
+    "geo": [34.0837, 74.7973],
+    "device": {"simulator": "iPhone 16 Pro", "ios": 26, "text_size": "large", "theme": "light"},
+    "athena": {"name": "Zoya Mir", "phone": "+919000000016", "doctor": {"name": "Dr Sana Wani", "phone": "+919000000116"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": null, "dates": {"from": "last_period", "weeks": 6}, "birthday": "1997-04-18"}}
+  },
+  {
+    "id": "harpreet",
+    "platform": "ios",
+    "profile": "31, about 34 weeks pregnant, holds an iPad mini in one hand while cooking.",
+    "goal": "Keep a moment with a photo, leave the app in the middle of it, then come back and finish.",
+    "locale": "en-IN",
+    "geo": [31.634, 74.8723],
+    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 26, "text_size": "large", "theme": "light"},
+    "athena": {"name": "Harpreet Kaur", "phone": "+919000000017", "doctor": {"name": "Dr Gurpreet Sandhu", "phone": "+919000000117"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Simmi", "dates": {"from": "due", "weeks": 34}, "birthday": "1995-08-08"}}
+  },
+  {
+    "id": "tanvi",
+    "platform": "ios",
+    "profile": "37, lawyer, about 10 weeks pregnant, larger accessibility text, reads the fine print.",
+    "goal": "Read every consent and privacy line, add a profile photo, then sign out and back in.",
+    "locale": "en-IN",
+    "geo": [18.5204, 73.8567],
+    "device": {"simulator": "iPhone 16 Plus", "ios": 26, "text_size": "accessibility-medium", "theme": "light"},
+    "athena": {"name": "Tanvi Deshpande", "phone": "+919000000018", "doctor": {"name": "Dr Aditi Bhave", "phone": "+919000000118"}, "account": "new", "onboarding": {"intent": "expecting", "baby_nickname": "Bubbles", "dates": {"from": "due", "weeks": 10}, "birthday": "1989-02-11"}}
+  },
+  {
+    "id": "radhika",
+    "platform": "ios",
+    "profile": "33, accountant, about 22 weeks pregnant, checks every date and number.",
+    "goal": "Edit her pregnancy dates (her last period, then her due date) and check that the week is the same everywhere it shows.",
+    "locale": "en-IN",
+    "geo": [21.1458, 79.0882],
+    "device": {"simulator": "iPhone 16e", "ios": 26, "text_size": "extra-large", "theme": "light"},
+    "athena": {"name": "Radhika Joshi", "phone": "+919000000019", "doctor": {"name": "Dr Prakash Wagh", "phone": "+919000000119"}, "account": "seeded", "seed": {"date_of_birth": "1993-01-30", "weeks": 22, "dates_from": "last_period", "emergency_contact": "+919000000219", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 12}, {"file": "dating-scan.jpg", "name": "usg-anomaly-scan", "week": 20}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 16}]}}
+  },
+  {
+    "id": "sara",
+    "platform": "ios",
+    "profile": "36, architect, about 26 weeks pregnant, big iPad with small text, dark mode, likes dense layouts.",
+    "goal": "Report wasted space and stretched layouts on the Passport, the library and sharing.",
+    "locale": "en-IN",
+    "geo": [9.9312, 76.2673],
+    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 26, "text_size": "small", "theme": "dark"},
+    "athena": {"name": "Sara Thomas", "phone": "+919000000020", "doctor": {"name": "Dr George Varghese", "phone": "+919000000120"}, "account": "seeded", "seed": {"date_of_birth": "1990-12-12", "weeks": 26, "dates_from": "due", "emergency_contact": "+919000000220", "documents": [{"file": "cbc.pdf", "name": "lab-cbc", "week": 12}, {"file": "thyroid.pdf", "name": "lab-thyroid-profile", "week": 12}, {"file": "dating-scan.jpg", "name": "usg-anomaly-scan", "week": 20}, {"file": "iron-folic.pdf", "name": "rx-iron-and-folic-acid", "week": 14}, {"file": "antenatal-visit.pdf", "name": "visit-antenatal-check", "week": 24}, {"file": "discharge-summary.pdf", "name": "discharge-summary"}]}}
   }
 ]

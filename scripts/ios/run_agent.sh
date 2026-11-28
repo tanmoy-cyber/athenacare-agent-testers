@@ -27,6 +27,7 @@ fi
 xcrun simctl location "$UDID" set "$GEO" 2>/dev/null || true
 APP=$(find app -maxdepth 2 -name '*.app' -type d | head -1)
 xcrun simctl install "$UDID" "$APP" || { echo "install failed"; exit 1; }
+bash scripts/athenacare/device-files.sh ios "$UDID"   # AthenaCare's sample reports, for the document picker
 # The bundle id inside the app wins: it often differs from the Android package
 # (a new Flutter app is com.example.myApp on iOS, com.example.my_app on Android)
 BID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP/Info.plist" 2>/dev/null)

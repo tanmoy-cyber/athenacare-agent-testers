@@ -101,6 +101,7 @@ jobs:
       android: ${{ steps.m.outputs.android }}
       ios: ${{ steps.m.outputs.ios }}
       web: ${{ steps.m.outputs.web }}
+      athena: ${{ steps.m.outputs.athena }}
     steps:
       - uses: actions/checkout@v4
       - name: Check setup
@@ -123,7 +124,33 @@ jobs:
           { PERSONAS="$A" PLATFORM=android python3 scripts/matrix.py
             PERSONAS="$I" PLATFORM=ios python3 scripts/matrix.py
             PERSONAS="$W" PLATFORM=web python3 scripts/matrix.py; } >> "$GITHUB_OUTPUT"
+          # AthenaCare personas (an "athena" block in personas.json) need their test accounts prepared first
+          python3 -c 'import json, os, sys
+          wanted = {p.strip() for v in sys.argv[1:] for p in v.split(",") if p.strip() not in ("", "none")}
+          ps = json.load(open("personas.json", encoding="utf-8"))
+          hit = any("athena" in p and (p["id"] in wanted or ("all" in wanted)) for p in ps)
+          print("athena=" + ("true" if hit else "false"))' "$A" "$I" >> "$GITHUB_OUTPUT"
           case "$(printf '%s' "$W" | tr -d ' ,')" in ""|none) ;; *) case "$U" in https://*|http://*) ;; *) echo "::error::web_personas needs web_url (https://...)"; exit 1 ;; esac ;; esac
+
+  # AthenaCare: every run starts from known accounts on the dev server. New personas register on a number with
+  # no account; seeded personas sign in to one rebuilt for today (scripts/athenacare, from the app repo's
+  # testing/agent-testers). It runs beside the builds and ends long before a tester asks for a code.
+  prepare-accounts:
+    needs: plan
+    if: needs.plan.outputs.athena == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Reset the test accounts and seed the returning ones
+        env:
+          ATHENA_TEST_SUPPORT_TOKEN: ${{ secrets.ATHENA_TEST_SUPPORT_TOKEN }}
+        run: |
+          node scripts/athenacare/reset.mjs
+          node scripts/athenacare/seed.mjs --personas personas.json --fixtures fixtures/athenacare/seed
 
   build-android:
     needs: plan
@@ -244,7 +271,8 @@ jobs:
         with: { name: build-log-ios, path: results.enc/, retention-days: 7 }
 
   android:
-    needs: [plan, build-android]
+    needs: [plan, build-android, prepare-accounts]
+    if: ${{ !cancelled() && needs.build-android.result == 'success' && needs.prepare-accounts.result != 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -381,7 +409,8 @@ jobs:
         with: { name: "results-${{ matrix.persona }}", path: results.enc/, retention-days: 14 }
 
   ios:
-    needs: [plan, build-ios]
+    needs: [plan, build-ios, prepare-accounts]
+    if: ${{ !cancelled() && needs.build-ios.result == 'success' && needs.prepare-accounts.result != 'failure' }}
     runs-on: macos-26   # Xcode 26.4+ for Expo SDK 58; macos-15 stops at 26.3
     timeout-minutes: 120
     strategy:
