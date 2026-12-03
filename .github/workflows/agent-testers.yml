@@ -148,9 +148,23 @@ jobs:
       - name: Reset the test accounts and seed the returning ones
         env:
           ATHENA_TEST_SUPPORT_TOKEN: ${{ secrets.ATHENA_TEST_SUPPORT_TOKEN }}
+          A: ${{ inputs.android_personas }}
+          I: ${{ inputs.ios_personas }}
         run: |
-          node scripts/athenacare/reset.mjs
-          node scripts/athenacare/seed.mjs --personas personas.json --fixtures fixtures/athenacare/seed
+          # Only this run's numbers (TA-NN): other work on the dev server may be signed in to the rest.
+          # reset.mjs with no arguments resets all twenty, so it is never called without a list.
+          read -r NUMBERS SEEDED < <(python3 -c 'import json, sys
+          ps = json.load(open("personas.json", encoding="utf-8"))
+          picked = []
+          for platform, value in (("android", sys.argv[1]), ("ios", sys.argv[2])):
+              wanted = {p.strip() for p in value.split(",") if p.strip() not in ("", "none")}
+              picked += [p for p in ps if "athena" in p and p.get("platform") == platform and ("all" in wanted or p["id"] in wanted)]
+          ta = lambda p: "TA-" + p["athena"]["phone"][-2:]
+          print(",".join(ta(p) for p in picked) or "-", ",".join(ta(p) for p in picked if p["athena"]["account"] == "seeded") or "-")' "$A" "$I")
+          [ -n "$NUMBERS" ] && [ "$NUMBERS" != - ] || { echo "::error::no AthenaCare persona picked"; exit 1; }
+          echo "Resetting $NUMBERS; seeding ${SEEDED/#-/none}"
+          node scripts/athenacare/reset.mjs ${NUMBERS//,/ }
+          [ "$SEEDED" = - ] || node scripts/athenacare/seed.mjs --personas personas.json --fixtures fixtures/athenacare/seed --only "$SEEDED"
 
   build-android:
     needs: plan
